@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package communication_benchmark;
+
+service CommunicationService {
+  rpc Echo(EchoRequest) returns (EchoResponse);
+}
+
+message EchoRequest {
+  bytes payload = 1;
+}
+
+message EchoResponse {
+  bytes payload = 1;
+}
